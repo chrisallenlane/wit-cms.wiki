@@ -1,5 +1,3 @@
-Upgrading to v5.0.0
-===================
 `wit-cms@v5.0.0` is backwards-incompatible with prior versions. To upgrade to
 `v5.0.0`, you will need to make the following modifications to an existing
 project:
